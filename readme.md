@@ -121,5 +121,19 @@ Escape a compromised laboratory by switching between Echo (physical, interacts w
 - **Visual & audio design:** Cold industrial sci-fi lab aesthetic with simple geometric tiles, clear silhouettes, and strong foreground/background separation. VFX overlays, particle effects, and contextual SFX reinforce heat, frost, transformation, and death states.
 - **UI & progression:** Minimal HUD with stage label, death counter, and Void meter; level select screen with numbered nodes (1-1 to 4-5) and a main menu themed around Echo as “Specimen Zero”.
 - **Difficulty & feel:** Tight movement, short but demanding levels, and a visible death counter create a mildly unforgiving yet fair experience where solving a chamber and executing a clean run feels rewarding.
-- **Credits:** Developed by **Group 6** for 50.033 Game Design and Development:
-  - Yi Shen Goh, Jun Jin, Juliette Gelderland, Koo Rou Zhen, Lindero Dianthe Marithe Lumagui, and collaborators (see GDD/Appendix for full asset credits).
+
+---
+
+### Developers
+
+Specimen Zero was developed by **Group 6** for **50.033 Game Design and Development**.
+
+| Name | Role |
+|------|------|
+| Goh Yi Shen | Developer + Project Manager |
+| Jun Jin | Developer + Project Manager |
+| Juliette Gelderland | Level Designer + Art & Sound Director |
+| Koo Rou Zhen | Level Designer + SFX & VFX Director |
+| Lindero Dianthe Marithe Lumagui | Level Designer + Art / Narrative Director |
+
+_** Additional asset credits and references can be found in the [**GDD / Appendix**](https://drive.google.com/file/d/1GiGm2oivkgolf70-JaxrE5px0chcZGp-/view?usp=drive_link)._
